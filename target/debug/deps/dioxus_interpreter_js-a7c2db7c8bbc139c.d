@@ -1,0 +1,9 @@
+/Users/kevin/Documents/GitHub/ShopeeAds-Matrix/target/debug/deps/dioxus_interpreter_js-a7c2db7c8bbc139c.d: /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/lib.rs /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/sledgehammer_bindings.rs /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/../README.md /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/./interpreter.js /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/./common.js
+
+/Users/kevin/Documents/GitHub/ShopeeAds-Matrix/target/debug/deps/libdioxus_interpreter_js-a7c2db7c8bbc139c.rmeta: /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/lib.rs /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/sledgehammer_bindings.rs /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/../README.md /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/./interpreter.js /Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/./common.js
+
+/Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/lib.rs:
+/Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/sledgehammer_bindings.rs:
+/Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/../README.md:
+/Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/./interpreter.js:
+/Users/kevin/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/dioxus-interpreter-js-0.4.3/src/./common.js:
