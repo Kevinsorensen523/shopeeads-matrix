@@ -2,6 +2,8 @@
 
 A Rust + WebAssembly analytics dashboard for Shopee Ads built with Dioxus and Tailwind-inspired styling.
 
+> **Status:** practice / portfolio project, built to try Rust and WebAssembly in the browser. Not used in production.
+
 ## Setup
 
 1. Install the Dioxus CLI if you do not have it:
